@@ -1,3 +1,6 @@
-https://jsbin.com/qubevay
+Compilation of some programming problems commonly used in the technical exam for a front-end job position.
 
-<a class="jsbin-embed" href="https://jsbin.com/qubevay/embed">JS Bin on jsbin.com</a><script src="https://static.jsbin.com/js/embed.min.js?4.1.4"></script>
+
+
+Working link below.
+https://jsbin.com/qubevay
